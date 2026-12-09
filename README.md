@@ -1,6 +1,6 @@
 # Membrane Analysis for MoleditPy
 
-Analyze planar lipid bilayers from molecular dynamics structures and trajectories. The plugin calculates deuterium order parameters (SCD), area per lipid, membrane thickness, density profiles, lateral diffusion, and two-dimensional radial distribution functions (RDFs). It was inspired by MEMBPLUGIN. Match the reference atoms and observable definitions when comparing results. [MEMBPLUGIN paper](https://doi.org/10.1093/bioinformatics/btu037)
+Analyze planar lipid bilayers from molecular dynamics structures and trajectories. The plugin calculates deuterium order parameters (SCD), area per lipid, membrane thickness, density profiles, lateral diffusion, and two-dimensional radial distribution functions (RDFs).
 
 ## Installation
 
@@ -71,9 +71,7 @@ Enable **Density Profile**, then use **Add Profile** on the **Density and RDF** 
 | Legend Label | MDAnalysis Selection |
 | --- | --- |
 | Lipids (DOPC + DPPC) | `resname DOPC DPPC` |
-| UNK | `resname UNK` |
 | Water | `resname TIP3` |
-| UNK C41 + C42 | `resname UNK and name C41 C42` |
 
 The density type, membrane reference atoms, frame range, and bins are shared by all profiles. **Results → Density Profile** overlays the curves on the same axes. **Save Results… → CSV (Current Table)** exports one z column and one density column per curve. Use **Export Plot…** for PNG or SVG. **Save Settings…** stores all profile labels and selections, and older single-selection JSON files load as one row.
 
