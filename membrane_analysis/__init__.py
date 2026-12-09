@@ -1,7 +1,10 @@
 PLUGIN_NAME = "Membrane Analysis"
-PLUGIN_VERSION = "1.1.3"
+PLUGIN_VERSION = "1.1.4"
+PLUGIN_AUTHOR = "13ray0914"
 PLUGIN_DESCRIPTION = "Analyze the structure, density, and lateral dynamics of planar lipid bilayers."
 PLUGIN_SUPPORTED_MOLEDITPY_VERSION = ">=5.0.0,<6.0.0"
+PLUGIN_SUPPORTED_PYTHON_VERSION = ">=3.11,<3.15"
+PLUGIN_TAGS = ["Analysis", "Visualization"]
 PLUGIN_DEPENDENCIES = ["MDAnalysis>=2.10,<3", "numpy", "scipy", "matplotlib>=3.8"]
 
 
