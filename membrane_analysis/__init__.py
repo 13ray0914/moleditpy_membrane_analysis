@@ -1,6 +1,7 @@
 PLUGIN_NAME = "Membrane Analysis"
-PLUGIN_VERSION = "1.1.4"
+PLUGIN_VERSION = "1.1.5"
 PLUGIN_AUTHOR = "13ray0914"
+PLUGIN_LICENSE = "LGPL-3.0-or-later"
 PLUGIN_DESCRIPTION = "Analyze the structure, density, and lateral dynamics of planar lipid bilayers."
 PLUGIN_SUPPORTED_MOLEDITPY_VERSION = ">=5.0.0,<6.0.0"
 PLUGIN_SUPPORTED_PYTHON_VERSION = ">=3.11,<3.15"

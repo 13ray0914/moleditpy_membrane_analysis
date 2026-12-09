@@ -132,3 +132,9 @@ The maximum lag is half the number of analyzed frames. The automatic fit spans a
 ## Tests
 
 From the source folder, run `py -3.14 -B -m unittest discover -s tests -v` using the MoleditPy interpreter. The numerical tests check SCD, area, density, RDF, and periodic MSD on generated bilayers. The GUI tests use the MoleditPy plugin loader and check file import from the main window, analysis, plotting, and export.
+
+## License
+
+Copyright © 2026 13ray0914
+
+Membrane Analysis is distributed under the GNU Lesser General Public License, version 3 or any later version (`LGPL-3.0-or-later`). See the [LGPL license](LICENSE) and the [GNU GPL version 3 text](COPYING) incorporated by the LGPL.
